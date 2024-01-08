@@ -1,4 +1,4 @@
-![image](https://github.com/reijer-dev/decompiler-benchmarking/assets/29734312/7eac23d8-06cb-4fac-9bde-e9d7f0a90586)
+![image](https://github.com/reijer-dev/decompiler-benchmarking/assets/29734312/698a24f3-8ae5-43ee-b4eb-64e2923b54f8)
 
 ## purpose of this tool
 
