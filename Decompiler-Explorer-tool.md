@@ -1,5 +1,16 @@
 ![image](https://github.com/reijer-dev/decompiler-benchmarking/assets/29734312/7eac23d8-06cb-4fac-9bde-e9d7f0a90586)
 
+## purpose of this tool
+
+- to compare source code to what decompilers generate
+
+### how the program works
+
+More details are explained in comments in the code. Some extra general information:
+- The tool starts compilation and decompilation processes in the background. While those processes take place, you can still edit the source code.
+- If you click "Compile and decompile", any existing processes are aborted and new ones are started.
+- You can hide panels by using the checkboxes. If you hide a panel, all related tasks will pause, so that no CPU time is wasted on tasks of which the result can not be seen anyway. This should all work as expected: if you unhide a hidden panel, its tasks will resume again.
+
 ## how to run the tool
 
 The main function is in https://github.com/reijer-dev/decompiler-benchmarking/blob/master/src/main/java/nl/ou/debm/devtools/explorer/Main.java . Run that file to start the tool.
@@ -113,10 +124,3 @@ public class ghidra_decompile extends ghidra.app.script.GhidraScript {
     }
 }
 ```
-
-## notes about program architecture
-
-More details are explained in comments in the code. Some extra general information:
-- The tool starts compilation and decompilation processes in the background. While those processes take place, you can still edit the source code.
-- If you click "Compile and decompile", any existing processes are aborted and new ones are started.
-- You can hide panels by using the checkboxes. If you hide a panel, all related tasks will pause, so that no CPU time is wasted on tasks of which the result can not be seen anyway. This should all work as expected: if you unhide a hidden panel, its tasks will resume again.
